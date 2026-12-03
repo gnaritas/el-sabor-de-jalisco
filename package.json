@@ -1,0 +1,8 @@
+{
+  "name": "el-sabor-de-jalisco",
+  "version": "1.0.0",
+  "description": "El Sabor de Jalisco — Wichita, Kansas — one-site static lane template (node stdlib server).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "railway": "^3.20.3" }
+}

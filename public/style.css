@@ -1,0 +1,131 @@
+/* El Sabor de Jalisco — hand-rolled stylesheet. Warm Guadalajara palette:
+   cream paper, oxblood band, marigold, Talavera cobalt, chile red. No web fonts, no JS. */
+:root{
+  --cream:#F7EFD8; --paper:#FFF8EA; --ink:#33100D; --oxblood:#3A1210;
+  --oxblood2:#4A1A14; --marigold:#D9822B; --gold:#E9A13B; --cobalt:#23508F;
+  --cobalt2:#2F6BB4; --chile:#B43F2C; --tan:#C9A98B; --mud:#6B4A33; --sand:#E8D9BC;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:17px/1.65 Georgia,"Times New Roman",serif;color:var(--ink);background:var(--cream);overflow-wrap:break-word}
+h1,h2,h3{margin:0 0 14px;line-height:1.1;font-weight:700;letter-spacing:.4px}
+h1{font-size:clamp(34px,6vw,54px)}
+h2{font-size:clamp(25px,4vw,37px)}
+h3{font-size:21px}
+p{margin:0 0 16px}
+a{color:var(--cobalt)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.sans{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.kicker{font:700 13px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+.kicker.blue{color:var(--cobalt)}
+.lede{font-size:clamp(17px,2.2vw,21px);max-width:62ch;color:#54331F}
+.srcline{font-size:13.5px;color:#8A6F52;margin:18px 0 0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--oxblood);padding:10px 16px;z-index:10;font:700 14px system-ui,sans-serif;text-decoration:none}
+.skip:focus{left:8px;top:8px}
+/* papel picado ribbon — CSS-only, festive Jalisco signal */
+.papel{height:10px;background:repeating-linear-gradient(135deg,var(--cobalt) 0 14px,var(--gold) 14px 28px,var(--chile) 28px 42px,var(--paper) 42px 56px)}
+header.site{background:var(--oxblood);color:var(--cream);padding:15px 0}
+.headwrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font:700 22px/1.15 Georgia,"Times New Roman",serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream);text-decoration:none}
+.brand span{color:var(--gold)}
+.nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-size:15px}
+.nav a{color:var(--cream);text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.nav .btn.fill{padding:11px 16px;font-size:13px}
+.btn{display:inline-block;border:0;cursor:pointer;font:700 15px/1.1 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;padding:15px 24px;border-radius:4px;text-decoration:none}
+.btn.fill{background:var(--gold);color:var(--oxblood)}
+.btn.fill:hover{background:var(--marigold)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.ctarow{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:0}
+.minrow{display:flex;gap:20px;flex-wrap:wrap}
+.minrow a{color:var(--cobalt);font-weight:700}
+/* hero */
+.hero{background:linear-gradient(180deg,#2B0D0A,#3A1210 55%,var(--oxblood2));color:var(--cream);padding:64px 0 60px}
+.hero .lede{color:#F0DFC2}
+.heroh1{text-transform:uppercase;letter-spacing:2px;font-size:clamp(36px,7vw,64px);margin-bottom:18px}
+.cta{margin-top:28px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.cta .call{color:var(--gold);font-weight:700;font-size:19px;text-decoration:underline}
+/* bands */
+.band{padding:56px 0}
+.band.light{background:var(--cream)}
+.band.paper{background:var(--paper)}
+.band.darker{background:linear-gradient(180deg,var(--oxblood2),#401611);color:var(--cream)}
+.band.darker .lede{color:#EEDFC4}
+.band.darker .srcline{color:var(--tan)}
+.bandhead{margin-bottom:8px}
+.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:22px 0 4px}
+a.plate{color:inherit}
+.plate{background:#fff;border:1px solid var(--sand);border-top:5px solid var(--chile);padding:18px;display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.plate:hover{border-color:var(--marigold)}
+.pname{font-weight:700;font-size:19px;margin:0 0 6px}
+.pnote{margin:0;color:var(--mud);font-size:15.5px;line-height:1.5}
+.menucat{font:700 13px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:var(--cobalt);margin:34px 0 4px}
+.body{max-width:72ch}
+.body p{margin:0 0 16px}
+.srcline{margin-top:22px}
+/* fact grid (home darker band) */
+.factgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:26px 0 4px}
+.fact{background:rgba(255,248,234,.08);border-left:4px solid var(--gold);padding:14px 16px;font-size:15.5px;line-height:1.5;color:var(--cream)}
+.fact b{display:block;font:700 12px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:7px;color:var(--gold)}
+/* link cards */
+.linkcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.linkcard{background:var(--cream);border:1px solid var(--sand);padding:24px;border-top:5px solid var(--marigold)}
+.linkcard.cobalt{border-top-color:var(--cobalt)}
+.linkcard h3{margin-bottom:8px}
+.linkcard h3 a{color:inherit;text-decoration:none}
+.linkcard h3 a:hover{text-decoration:underline}
+.linkcard p{color:var(--mud);font-size:15.5px}
+.more{font:700 13px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--cobalt);text-decoration:none}
+.more:hover{text-decoration:underline}
+/* subpage hero */
+.pagehero{background:linear-gradient(180deg,#2B0D0A,#431712);color:var(--cream);padding:50px 0}
+.pagehero .lede{color:#EEDFC4}
+.crumb{font-size:13.5px;color:var(--tan);margin:0 0 14px;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.crumb a{color:var(--gold)}
+/* pull quote */
+.pull{font-size:clamp(21px,3vw,28px);font-style:italic;border-left:5px solid var(--gold);padding-left:18px;margin:0 0 8px;max-width:56ch;color:#2E0F0C}
+cite{display:block;color:#8A6F52;margin:0 0 24px}
+/* faq */
+.faq details{border-bottom:1px solid #E0CFAE;padding:14px 0}
+.faq summary{font-weight:700;font-size:18.5px;cursor:pointer;color:var(--oxblood)}
+.faq details p{margin-top:10px;max-width:70ch}
+/* contact */
+.contactgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+.contact-form .frow{margin-bottom:16px}
+.contact-form label{display:block;font:700 12.5px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:7px;color:var(--oxblood)}
+.contact-form input,.contact-form textarea{width:100%;max-width:100%;font:16px Georgia,"Times New Roman",serif;padding:12px 14px;border:1px solid #C9B48F;background:#fff;color:var(--oxblood);border-radius:3px}
+.contact-form textarea{min-height:150px}
+.formnote{font-size:13.5px;color:#8A6F52;margin:14px 0 0}
+.contactinfo h2{margin-bottom:10px}
+.contactinfo .addr{font-size:21px;line-height:1.4}
+.contactinfo p{margin-bottom:14px}
+.dlink{color:inherit;text-decoration:underline}
+.info-line{font-size:16.5px;margin-bottom:8px}
+.info-line a{text-decoration:underline}
+.info-note{font-size:14px;color:var(--mud);margin-top:16px}
+/* visit grid + map */
+.visitgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:34px;align-items:center}
+.visitgrid h2{margin-bottom:10px}
+.visitnote{max-width:46ch;color:#54331F}
+.mapcell iframe{width:100%;height:380px;border:1px solid #C9B48F;border-radius:4px;background:var(--paper);display:block}
+/* utilities */
+.utilhero{background:linear-gradient(180deg,#2B0D0A,#431712);color:var(--cream);padding:96px 0;text-align:center}
+.utilwrap{max-width:720px;margin:0 auto;padding:0 22px}
+.utilhero .lede{color:#EEDFC4}
+.utilhero .ctarow{justify-content:center;margin-top:28px}
+/* footer */
+footer{background:var(--oxblood);color:#E9D9BE;padding:36px 0 42px;font-size:15px;line-height:1.7}
+footer a{color:var(--gold)}
+.footline{margin:0 0 10px;max-width:80ch}
+/* responsive */
+@media (max-width:860px){
+  .contactgrid,.visitgrid{grid-template-columns:1fr}
+  .hero{padding:46px 0 44px}
+  .band{padding:44px 0}
+  .mapcell iframe{height:300px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .nav{gap:12px}
+  .brand{font-size:19px}
+}
